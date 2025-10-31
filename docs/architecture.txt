@@ -1,0 +1,25 @@
+Architecture Diagram for PharmaDoc RAG Assistant
+
+Raw Documents (PDF/TXT)
+    |
+    v
+ETL Pipeline (ingest.py)
+- Extract text
+- Clean and chunk
+- Save as JSONL
+    |
+    v
+Embeddings & Indexing (embed_index.py)
+- Generate sentence embeddings
+- Store in ChromaDB vector DB
+    |
+    v
+FastAPI Backend (app.py)
+- /query endpoint: embed question, retrieve top-k docs, construct prompt
+- /ingest endpoint: trigger ETL and indexing
+    |
+    v
+React Frontend
+- Input question
+- Call /query API
+- Display retrieved docs and prompt

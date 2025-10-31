@@ -1,0 +1,22 @@
+Manufacturing Standard Operating Procedure (SOP) for Tablet Production
+
+1. Raw Material Inspection
+   - Check purity of active pharmaceutical ingredient (API).
+   - Verify excipients meet specifications.
+
+2. Mixing
+   - Blend API with fillers, binders, and lubricants.
+   - Use controlled environment to prevent contamination.
+
+3. Compression
+   - Press mixture into tablets using rotary press.
+   - Monitor weight and hardness.
+
+4. Coating (if applicable)
+   - Apply film coating for taste masking or controlled release.
+
+5. Packaging
+   - Seal in blister packs or bottles.
+   - Label with batch number and expiry date.
+
+Quality Control: Test for dissolution, potency, and impurities.

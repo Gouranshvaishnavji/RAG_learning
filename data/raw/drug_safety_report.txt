@@ -1,0 +1,13 @@
+Drug Safety Report for Aspirin
+
+Patient ID: 12345
+Age: 45
+Gender: Female
+
+Adverse Event: Severe headache and nausea after taking 500mg aspirin.
+
+Reported on: 2023-10-01
+
+Assessment: Possible allergic reaction. Recommend discontinuation and alternative pain relief.
+
+Follow-up: Patient recovered after stopping medication.
