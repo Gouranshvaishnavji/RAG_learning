@@ -37,7 +37,7 @@ Prereqs
 
 ```powershell
 git clone <REPO_URL>
-cd pharmadoc-rag
+cd Ai_wrapper_basics
 ```
 
 2) Backend: create a venv and install
