@@ -15,7 +15,7 @@ DATA_PROCESSED = Path(__file__).resolve().parents[2] / "data" / "processed"
 DATA_PROCESSED.mkdir(parents=True, exist_ok=True)
 
 def extract_text_from_pdf(path: Path) -> str:
-    # Very basic PDF text extraction
+    # our basic PDF text extraction
     text_parts = []
     with pdfplumber.open(str(path)) as pdf:
         for page in pdf.pages:

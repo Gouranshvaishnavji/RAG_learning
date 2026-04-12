@@ -3,6 +3,8 @@
 
 Hey — I built this project while I was learning how retrieval-augmented generation (RAG) works for domain documents (pharma SOPs, safety reports, etc.). The goal was simple: ask plain-English questions about a folder of documents and get answers that point back to the exact source paragraphs so you can verify them.
 
+Full documentation (recommended): see [docs/PROJECT_DOCUMENTATION.md](docs/PROJECT_DOCUMENTATION.md).
+
 
 ## TL;DR
 
@@ -51,26 +53,30 @@ pip install -r requirements.txt
 
 3) Configure secrets
 
-- This repo has a `backend/.env` (edit it) — there isn't a `.env.example` in the tree, so either edit that file or create `backend/.env` with your keys (for example, `OPENAI_API_KEY=` or `GOOGLE_API_KEY=` depending on which provider you use).
+- This repo uses Google Gemini in the backend. Create/edit `backend/.env` with:
+
+	- `GOOGLE_API_KEY=...`
 
 4) Add documents
 
-Put PDFs, DOCX, or TXT files into the top-level `data/raw/` folder. Example files are in `data/raw/` in this repo.
+Put PDF or TXT files into the top-level `data/raw/` folder. Example files are in `data/raw/` in this repo.
 
 5) Ingest and build the index
 
 ```powershell
-# from the repo root (or cd into backend)
-python backend/scripts/ingest.py --source data/raw --out data/processed --recursive
-python backend/scripts/embed_index.py --input data/processed --index_dir backend/chroma_db --rebuild
+cd backend
+python scripts\ingest.py
+python scripts\embed_index.py
 ```
 
 6) Run the API
 
 ```powershell
-# from the repo root
-uvicorn backend.app:app --reload --port 8000
+cd backend
+uvicorn app:app --reload --port 8000
 ```
+
+Note: the current code uses a relative Chroma path `./chroma_db`, so running from `backend/` keeps the DB in `backend/chroma_db/`.
 
 7) Run the frontend
 
@@ -84,7 +90,7 @@ Open the frontend (Vite default shows the URL in the terminal, commonly http://l
 
 ## API (short)
 
-- POST /query — body: `{ "question": "...", "top_k": 3 }` — returns the generated answer plus the retrieved passages and source metadata.
+- POST /query — body: `{ "question": "...", "top_k": 3 }` — returns the generated answer plus retrieved passages and source metadata.
 - POST /ingest — convenience endpoint to run ingestion (useful for demos; the scripts are the canonical way).
 - GET /status — returns index/collection status.
 
