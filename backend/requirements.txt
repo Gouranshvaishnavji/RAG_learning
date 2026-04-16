@@ -4,6 +4,7 @@ chromadb
 sentence-transformers
 pydantic
 pdfplumber
+python-multipart
 pytest
 pandas
 google-generativeai
