@@ -7,5 +7,6 @@ pdfplumber
 python-multipart
 pytest
 pandas
-google-generativeai
+google-genai
+email-validator
 python-dotenv
