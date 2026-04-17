@@ -1,9 +1,698 @@
 {
-  "users": {},
-  "auth_sessions": {},
-  "profiles": {},
-  "docs": {},
-  "sessions": {},
-  "performance": {},
-  "study_plans": {}
+  "users": {
+    "ee9bfcaffa91": {
+      "id": "ee9bfcaffa91",
+      "name": "QA User",
+      "email": "qa_user_1776408352@example.com",
+      "password_hash": "3afeed04eeca02f36260571b19deb0898adfabcf3d0283aacdc9cafb81e0b0e1",
+      "created_at": "2026-04-17T06:45:52.681622+00:00"
+    },
+    "13b763283c58": {
+      "id": "13b763283c58",
+      "name": "QA User Two",
+      "email": "qa_user2_1776408352@example.com",
+      "password_hash": "3afeed04eeca02f36260571b19deb0898adfabcf3d0283aacdc9cafb81e0b0e1",
+      "created_at": "2026-04-17T06:46:07.000472+00:00"
+    },
+    "bea77dfe5bfb": {
+      "id": "bea77dfe5bfb",
+      "name": "UI Flow User",
+      "email": "ui_flow_1744980000@example.com",
+      "password_hash": "3afeed04eeca02f36260571b19deb0898adfabcf3d0283aacdc9cafb81e0b0e1",
+      "created_at": "2026-04-17T06:51:15.526064+00:00"
+    }
+  },
+  "auth_sessions": {
+    "fbd28de27a434d7cab9527d2781919fdfd192ce1488642b992679ba643f42b36": {
+      "user_id": "ee9bfcaffa91",
+      "created_at": "2026-04-17T06:45:52.681622+00:00",
+      "expires_at": "2026-05-17T06:45:52.681622+00:00"
+    },
+    "755eb47e9ce647b3b3db1c6f6d7e481b0f80ee6923e0416b90d5630f81ce26a5": {
+      "user_id": "ee9bfcaffa91",
+      "created_at": "2026-04-17T06:45:52.740940+00:00",
+      "expires_at": "2026-05-17T06:45:52.740940+00:00"
+    },
+    "7714e01d8c0b4deba9aeb10db180d8cdbb4fcc5875e64c57b403473ef18194df": {
+      "user_id": "13b763283c58",
+      "created_at": "2026-04-17T06:46:07.000472+00:00",
+      "expires_at": "2026-05-17T06:46:07.000472+00:00"
+    },
+    "74cf043acf534348b3f78eb633b8ac5bb5b9a6343d5e468297c9a4dfafea56f6": {
+      "user_id": "bea77dfe5bfb",
+      "created_at": "2026-04-17T06:51:15.526064+00:00",
+      "expires_at": "2026-05-17T06:51:15.526064+00:00"
+    }
+  },
+  "profiles": {
+    "ee9bfcaffa91": {
+      "user_id": "ee9bfcaffa91",
+      "goals": "Finish everything in 1 day",
+      "strengths": [],
+      "weaknesses": [
+        "OS scheduling"
+      ],
+      "pace": "balanced",
+      "preferred_learning_style": "visual",
+      "preferred_modes": [
+        "deep_focus",
+        "2min_revision"
+      ],
+      "known_concepts": [
+        "scheduling",
+        "time",
+        "operating",
+        "systems",
+        "chooses",
+        "process",
+        "runs",
+        "next",
+        "OS scheduling"
+      ],
+      "weak_concepts": {
+        "OS scheduling": {
+          "mastery": 0.56,
+          "interval_days": 2,
+          "next_review": "2026-04-19",
+          "last_score": 0.9
+        }
+      },
+      "study_streak": 1,
+      "xp": 118,
+      "mastery_by_topic": {
+        "OS scheduling": 0.9
+      },
+      "last_active": "2026-04-17T06:46:15.466095+00:00",
+      "last_study_date": "2026-04-17",
+      "total_sessions": 15
+    },
+    "13b763283c58": {
+      "user_id": "13b763283c58",
+      "goals": "Start DBMS in 5 days",
+      "strengths": [],
+      "weaknesses": [],
+      "pace": "balanced",
+      "preferred_learning_style": "mixed",
+      "preferred_modes": [
+        "deep_focus",
+        "2min_revision"
+      ],
+      "known_concepts": [
+        "dbms",
+        "normalization",
+        "ensures",
+        "reduced",
+        "redundancy",
+        "anomaly",
+        "control"
+      ],
+      "weak_concepts": {},
+      "study_streak": 0,
+      "xp": 0,
+      "mastery_by_topic": {},
+      "last_active": "2026-04-17T06:46:07.000472+00:00",
+      "last_study_date": "",
+      "total_sessions": 0
+    },
+    "bea77dfe5bfb": {
+      "user_id": "bea77dfe5bfb",
+      "goals": "Finish OS in 7 days",
+      "strengths": [],
+      "weaknesses": [],
+      "pace": "balanced",
+      "preferred_learning_style": "mixed",
+      "preferred_modes": [
+        "deep_focus",
+        "2min_revision"
+      ],
+      "known_concepts": [
+        "time",
+        "processes",
+        "computer",
+        "networks",
+        "process",
+        "scheduler",
+        "allocates",
+        "fairly"
+      ],
+      "weak_concepts": {},
+      "study_streak": 1,
+      "xp": 5,
+      "mastery_by_topic": {},
+      "last_active": "2026-04-17T06:52:36.300408+00:00",
+      "last_study_date": "2026-04-17",
+      "total_sessions": 1
+    }
+  },
+  "docs": {
+    "ee9bfcaffa91": [
+      {
+        "doc_id": "c5cc0368b1224b7e8befbcbe1a707ea2",
+        "source": "os_notes.pdf",
+        "file_hash": "a11735eaa8a448e2107d061da169940d7627a619e4ef864fa45a0ecba72eddcc",
+        "uploaded_at": "2026-04-17T06:45:53.451484+00:00",
+        "chunks": 3,
+        "modules": [
+          {
+            "chapter": "Overview",
+            "topic": "Overview",
+            "concepts": [
+              "scheduling",
+              "time",
+              "operating",
+              "systems",
+              "chooses",
+              "process",
+              "runs",
+              "next"
+            ],
+            "estimated_minutes": 15
+          },
+          {
+            "chapter": "Chapter 2 Memory Management",
+            "topic": "Chapter 2 Memory Management",
+            "concepts": [
+              "scheduling",
+              "time",
+              "paging",
+              "divides",
+              "memory",
+              "fixed-size",
+              "pages",
+              "uses"
+            ],
+            "estimated_minutes": 15
+          },
+          {
+            "chapter": "Chapter 2 Memory Management",
+            "topic": "Chapter 2 Memory Management",
+            "concepts": [
+              "paging",
+              "divides",
+              "memory",
+              "fixed-size",
+              "pages",
+              "uses",
+              "page",
+              "tables"
+            ],
+            "estimated_minutes": 15
+          }
+        ],
+        "concepts": [
+          "scheduling",
+          "time",
+          "operating",
+          "systems",
+          "chooses",
+          "process",
+          "runs",
+          "next",
+          "paging",
+          "divides",
+          "memory",
+          "fixed-size",
+          "pages",
+          "uses",
+          "page",
+          "tables"
+        ]
+      }
+    ],
+    "13b763283c58": [
+      {
+        "doc_id": "7deb262f75714990955200ae57af03dc",
+        "source": "dbms.txt",
+        "file_hash": "212a5db3573842cf68492a2397b8eca87869bb106a3b5b2ad31b5c8638f4c37d",
+        "uploaded_at": "2026-04-17T06:46:07.094111+00:00",
+        "chunks": 1,
+        "modules": [
+          {
+            "chapter": "Overview",
+            "topic": "Overview",
+            "concepts": [
+              "dbms",
+              "normalization",
+              "ensures",
+              "reduced",
+              "redundancy",
+              "anomaly",
+              "control"
+            ],
+            "estimated_minutes": 15
+          }
+        ],
+        "concepts": [
+          "dbms",
+          "normalization",
+          "ensures",
+          "reduced",
+          "redundancy",
+          "anomaly",
+          "control"
+        ]
+      }
+    ],
+    "bea77dfe5bfb": [
+      {
+        "doc_id": "228a4bc679bd4d2683d31915ca5b1bff",
+        "source": "ui_upload.txt",
+        "file_hash": "9da7f4eb5930ff212139173d519ea2f50b668b36bd7a7b2a7d13de12b8dd0d75",
+        "uploaded_at": "2026-04-17T06:51:58.336093+00:00",
+        "chunks": 1,
+        "modules": [
+          {
+            "chapter": "Overview",
+            "topic": "Overview",
+            "concepts": [
+              "time",
+              "processes",
+              "computer",
+              "networks",
+              "process",
+              "scheduler",
+              "allocates",
+              "fairly"
+            ],
+            "estimated_minutes": 15
+          }
+        ],
+        "concepts": [
+          "time",
+          "processes",
+          "computer",
+          "networks",
+          "process",
+          "scheduler",
+          "allocates",
+          "fairly"
+        ]
+      }
+    ]
+  },
+  "sessions": {
+    "ee9bfcaffa91": [
+      {
+        "at": "2026-04-17T06:45:53.699843+00:00",
+        "question": "summarize chapter 1",
+        "intent": "summarization",
+        "difficulty_signal": "adaptive",
+        "section": null,
+        "answer_preview": "Analogy Layer:\nLearning without source material is like solving a puzzle with missing pieces.\n\nTechnical Explanation:\nI cannot confidently ground this in your uploaded materials. Upload relevant sections or refine the question with chapter context.\n\nReal-world Use Case:\nIn exam prep, this prevents f"
+      },
+      {
+        "at": "2026-04-17T06:45:54.964744+00:00",
+        "question": "explain OS scheduling simply",
+        "intent": "deep_explanation",
+        "difficulty_signal": "easy",
+        "section": null,
+        "answer_preview": "Error generating mentor response: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      {
+        "at": "2026-04-17T06:45:55.018059+00:00",
+        "question": "test me on DBMS normalization",
+        "intent": "testing",
+        "difficulty_signal": "adaptive",
+        "section": null,
+        "answer_preview": "Analogy Layer:\nLearning without source material is like solving a puzzle with missing pieces.\n\nTechnical Explanation:\nI cannot confidently ground this in your uploaded materials. Upload relevant sections or refine the question with chapter context.\n\nReal-world Use Case:\nIn exam prep, this prevents f"
+      },
+      {
+        "at": "2026-04-17T06:45:55.077727+00:00",
+        "question": "revise key formulas quickly",
+        "intent": "revision",
+        "difficulty_signal": "adaptive",
+        "section": null,
+        "answer_preview": "Analogy Layer:\nLearning without source material is like solving a puzzle with missing pieces.\n\nTechnical Explanation:\nI cannot confidently ground this in your uploaded materials. Upload relevant sections or refine the question with chapter context.\n\nReal-world Use Case:\nIn exam prep, this prevents f"
+      },
+      {
+        "at": "2026-04-17T06:45:55.124532+00:00",
+        "question": "explain this",
+        "intent": "deep_explanation",
+        "difficulty_signal": "adaptive",
+        "section": null,
+        "answer_preview": "Analogy Layer:\nLearning without source material is like solving a puzzle with missing pieces.\n\nTechnical Explanation:\nI cannot confidently ground this in your uploaded materials. Upload relevant sections or refine the question with chapter context.\n\nReal-world Use Case:\nIn exam prep, this prevents f"
+      },
+      {
+        "at": "2026-04-17T06:46:00.521978+00:00",
+        "question": "explain OS scheduling simply",
+        "intent": "deep_explanation",
+        "difficulty_signal": "easy",
+        "section": null,
+        "answer_preview": "Analogy Layer:\nImagine you're the manager of a very busy kitchen with several chefs (processes) all needing to use the single oven (CPU) to bake different dishes. You, as the kitchen manager (OS scheduler), need to decide which chef gets to use the oven next and for how long. You want to make sure e"
+      },
+      {
+        "at": "2026-04-17T06:46:00.580163+00:00",
+        "question": "summarize and test me on chapter 1",
+        "intent": "testing",
+        "difficulty_signal": "adaptive",
+        "section": null,
+        "answer_preview": "Analogy Layer:\nLearning without source material is like solving a puzzle with missing pieces.\n\nTechnical Explanation:\nI cannot confidently ground this in your uploaded materials. Upload relevant sections or refine the question with chapter context.\n\nReal-world Use Case:\nIn exam prep, this prevents f"
+      },
+      {
+        "at": "2026-04-17T06:46:06.926140+00:00",
+        "question": "Explain Round Robin scheduling from chapter 1",
+        "intent": "deep_explanation",
+        "difficulty_signal": "adaptive",
+        "section": null,
+        "answer_preview": "Analogy Layer:\nImagine you and a few friends are sharing a single computer to do your homework. Instead of one person finishing all their homework before the next person gets a turn, you all agree to take turns. Each person gets exactly 5 minutes on the computer, then the next person gets 5 minutes,"
+      },
+      {
+        "at": "2026-04-17T06:46:06.983271+00:00",
+        "question": "Who won the football world cup in 1998?",
+        "intent": "qa",
+        "difficulty_signal": "adaptive",
+        "section": null,
+        "answer_preview": "Analogy Layer:\nLearning without source material is like solving a puzzle with missing pieces.\n\nTechnical Explanation:\nI cannot confidently ground this in your uploaded materials. Upload relevant sections or refine the question with chapter context.\n\nReal-world Use Case:\nIn exam prep, this prevents f"
+      },
+      {
+        "at": "2026-04-17T06:46:07.145557+00:00",
+        "question": "What is normalization?",
+        "intent": "qa",
+        "difficulty_signal": "adaptive",
+        "section": null,
+        "answer_preview": "Analogy Layer:\nLearning without source material is like solving a puzzle with missing pieces.\n\nTechnical Explanation:\nI cannot confidently ground this in your uploaded materials. Upload relevant sections or refine the question with chapter context.\n\nReal-world Use Case:\nIn exam prep, this prevents f"
+      },
+      {
+        "at": "2026-04-17T06:46:13.140627+00:00",
+        "question": "Explain paging in memory management",
+        "intent": "deep_explanation",
+        "difficulty_signal": "adaptive",
+        "section": null,
+        "answer_preview": "Error generating mentor response: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      {
+        "at": "2026-04-17T06:46:13.227840+00:00",
+        "question": "Now give me a quicker revision of what I struggled with",
+        "intent": "revision",
+        "difficulty_signal": "adaptive",
+        "section": null,
+        "answer_preview": "Analogy Layer:\nLearning without source material is like solving a puzzle with missing pieces.\n\nTechnical Explanation:\nI cannot confidently ground this in your uploaded materials. Upload relevant sections or refine the question with chapter context.\n\nReal-world Use Case:\nIn exam prep, this prevents f"
+      },
+      {
+        "at": "2026-04-17T06:46:14.242089+00:00",
+        "question": "Explain scheduling concept variant 3",
+        "intent": "deep_explanation",
+        "difficulty_signal": "adaptive",
+        "section": null,
+        "answer_preview": "Error generating mentor response: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, he"
+      },
+      {
+        "at": "2026-04-17T06:46:14.774228+00:00",
+        "question": "Explain scheduling concept variant 6",
+        "intent": "deep_explanation",
+        "difficulty_signal": "adaptive",
+        "section": null,
+        "answer_preview": "Error generating mentor response: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, he"
+      },
+      {
+        "at": "2026-04-17T06:46:15.466095+00:00",
+        "question": "Explain scheduling concept variant 11",
+        "intent": "deep_explanation",
+        "difficulty_signal": "adaptive",
+        "section": null,
+        "answer_preview": "Error generating mentor response: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, he"
+      }
+    ],
+    "13b763283c58": [],
+    "bea77dfe5bfb": [
+      {
+        "at": "2026-04-17T06:52:36.300408+00:00",
+        "question": "Explain round robin scheduling simply",
+        "intent": "deep_explanation",
+        "difficulty_signal": "easy",
+        "section": "",
+        "answer_preview": "Hello! Great goal to finish OS in 7 days \u2013 we'll break it down together. Let's tackle Round Robin scheduling.\n\nAnalogy Layer:\nImagine you and a few friends are sharing one delicious pizza, but you only have one knife to cut slices. To make sure everyone gets a fair share and no one goes hungry while"
+      }
+    ]
+  },
+  "performance": {
+    "ee9bfcaffa91": {
+      "quiz_history": [
+        {
+          "at": "2026-04-17T06:46:09.223200+00:00",
+          "topic": "OS scheduling",
+          "score": 5.0,
+          "out_of": 5.0,
+          "score_ratio": 1.0
+        },
+        {
+          "at": "2026-04-17T06:46:09.321293+00:00",
+          "topic": "OS scheduling",
+          "score": 2.0,
+          "out_of": 10.0,
+          "score_ratio": 0.2
+        },
+        {
+          "at": "2026-04-17T06:46:09.535796+00:00",
+          "topic": "OS scheduling",
+          "score": 9.0,
+          "out_of": 10.0,
+          "score_ratio": 0.9
+        }
+      ],
+      "generated_quizzes": [
+        {
+          "at": "2026-04-17T06:46:09.171208+00:00",
+          "topic": "OS scheduling",
+          "quiz_type": "mcq",
+          "questions": [
+            {
+              "id": 1,
+              "type": "mcq",
+              "question": "Which option best describes OS scheduling concept #1?",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "A",
+              "explanation": "Option A is selected as fallback when structured generation is unavailable."
+            },
+            {
+              "id": 2,
+              "type": "mcq",
+              "question": "Which option best describes OS scheduling concept #2?",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "A",
+              "explanation": "Option A is selected as fallback when structured generation is unavailable."
+            },
+            {
+              "id": 3,
+              "type": "mcq",
+              "question": "Which option best describes OS scheduling concept #3?",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "A",
+              "explanation": "Option A is selected as fallback when structured generation is unavailable."
+            },
+            {
+              "id": 4,
+              "type": "mcq",
+              "question": "Which option best describes OS scheduling concept #4?",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "A",
+              "explanation": "Option A is selected as fallback when structured generation is unavailable."
+            },
+            {
+              "id": 5,
+              "type": "mcq",
+              "question": "Which option best describes OS scheduling concept #5?",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "A",
+              "explanation": "Option A is selected as fallback when structured generation is unavailable."
+            }
+          ]
+        }
+      ],
+      "skipped_topics": [
+        "interrupts"
+      ],
+      "repeated_questions": [
+        "what is round robin"
+      ]
+    },
+    "13b763283c58": {
+      "quiz_history": [],
+      "generated_quizzes": [],
+      "skipped_topics": [],
+      "repeated_questions": []
+    },
+    "bea77dfe5bfb": {
+      "quiz_history": [],
+      "generated_quizzes": [],
+      "skipped_topics": [],
+      "repeated_questions": []
+    }
+  },
+  "study_plans": {
+    "ee9bfcaffa91": {
+      "created_at": "2026-04-17T06:46:09.415281+00:00",
+      "goal": "Finish everything in 1 day",
+      "days": 1,
+      "hours_per_day": 0.5,
+      "cadence": "daily",
+      "feasibility_note": "Plan generated from your uploaded modules.",
+      "plan": [
+        {
+          "day": 1,
+          "goal": "Finish everything in 1 day",
+          "cadence": "daily",
+          "total_minutes": 30,
+          "tasks": [
+            {
+              "topic": "OS scheduling",
+              "chapter": "Revision",
+              "source": "adaptive_engine",
+              "focus_minutes": 12,
+              "mode": "2-minute revision",
+              "micro_tasks": [
+                "Recall from memory",
+                "One analogy summary",
+                "One challenge question"
+              ]
+            },
+            {
+              "topic": "Overview",
+              "chapter": "Overview",
+              "source": "os_notes.pdf",
+              "focus_minutes": 15,
+              "mode": "2-minute revision",
+              "micro_tasks": [
+                "Read actively and annotate",
+                "Write 3 key takeaways",
+                "Self-test with one question"
+              ]
+            },
+            {
+              "topic": "Chapter 2 Memory Management",
+              "chapter": "Chapter 2 Memory Management",
+              "source": "os_notes.pdf",
+              "focus_minutes": 15,
+              "mode": "2-minute revision",
+              "micro_tasks": [
+                "Read actively and annotate",
+                "Write 3 key takeaways",
+                "Self-test with one question"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "13b763283c58": {
+      "created_at": "2026-04-17T06:46:09.465707+00:00",
+      "goal": "Start DBMS in 5 days",
+      "days": 5,
+      "hours_per_day": 1.0,
+      "cadence": "daily",
+      "feasibility_note": "Plan generated from your uploaded modules.",
+      "plan": [
+        {
+          "day": 1,
+          "goal": "Start DBMS in 5 days",
+          "cadence": "daily",
+          "total_minutes": 60,
+          "tasks": [
+            {
+              "topic": "Overview",
+              "chapter": "Overview",
+              "source": "dbms.txt",
+              "focus_minutes": 15,
+              "mode": "2-minute revision",
+              "micro_tasks": [
+                "Read actively and annotate",
+                "Write 3 key takeaways",
+                "Self-test with one question"
+              ]
+            },
+            {
+              "topic": "Overview",
+              "chapter": "Overview",
+              "source": "dbms.txt",
+              "focus_minutes": 15,
+              "mode": "2-minute revision",
+              "micro_tasks": [
+                "Read actively and annotate",
+                "Write 3 key takeaways",
+                "Self-test with one question"
+              ]
+            },
+            {
+              "topic": "Overview",
+              "chapter": "Overview",
+              "source": "dbms.txt",
+              "focus_minutes": 15,
+              "mode": "2-minute revision",
+              "micro_tasks": [
+                "Read actively and annotate",
+                "Write 3 key takeaways",
+                "Self-test with one question"
+              ]
+            },
+            {
+              "topic": "Overview",
+              "chapter": "Overview",
+              "source": "dbms.txt",
+              "focus_minutes": 15,
+              "mode": "2-minute revision",
+              "micro_tasks": [
+                "Read actively and annotate",
+                "Write 3 key takeaways",
+                "Self-test with one question"
+              ]
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "goal": "Start DBMS in 5 days",
+          "cadence": "daily",
+          "total_minutes": 0,
+          "tasks": []
+        },
+        {
+          "day": 3,
+          "goal": "Start DBMS in 5 days",
+          "cadence": "daily",
+          "total_minutes": 0,
+          "tasks": []
+        },
+        {
+          "day": 4,
+          "goal": "Start DBMS in 5 days",
+          "cadence": "daily",
+          "total_minutes": 0,
+          "tasks": []
+        },
+        {
+          "day": 5,
+          "goal": "Start DBMS in 5 days",
+          "cadence": "daily",
+          "total_minutes": 0,
+          "tasks": []
+        }
+      ]
+    },
+    "bea77dfe5bfb": []
+  }
 }

@@ -1,0 +1,4 @@
+Chapter 1 Computer Networks
+A process scheduler allocates CPU time fairly and efficiently.
+Round Robin assigns time slices and rotates processes.
+Priority scheduling favors higher-priority processes.
