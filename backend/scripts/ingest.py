@@ -4,7 +4,7 @@ Extract → Transform → Load (ETL) for simple document ingestion.
 """
 
 # pip install pandas pdfplumber
-import os
+# import os
 import json
 import re
 from pathlib import Path
@@ -23,7 +23,7 @@ def extract_text_from_pdf(path: Path) -> str:
     return "\n".join(text_parts)
 
 def clean_text(text: str) -> str:
-    # Normalize whitespace and remove repeated newlines
+    # normalize whitespace and remove repeated newlines
     text = re.sub(r"\s+", " ", text).strip()
     return text
 

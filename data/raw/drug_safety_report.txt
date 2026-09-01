@@ -1,13 +1,131 @@
 Drug Safety Report for Aspirin
 
-Patient ID: 12345
-Age: 45
-Gender: Female
+1. Overview
 
-Adverse Event: Severe headache and nausea after taking 500mg aspirin.
+Aspirin (acetylsalicylic acid) is one of the oldest and most extensively studied medications in clinical medicine. Originally developed as an analgesic and antipyretic, aspirin is now primarily recognized for its antiplatelet activity, making it a cornerstone in the prevention and treatment of thrombotic cardiovascular diseases. Despite being available over the counter in many countries, aspirin is not a benign medication. Modern clinical practice increasingly emphasizes individualized risk assessment because the drug can significantly increase gastrointestinal and intracranial bleeding risk in susceptible individuals. Recent evidence has shifted recommendations away from routine daily aspirin use in healthy adults without established cardiovascular disease, while continuing to support its role in secondary prevention after myocardial infarction, ischemic stroke, and certain vascular interventions.
 
-Reported on: 2023-10-01
+2. Mechanism of Action
 
-Assessment: Possible allergic reaction. Recommend discontinuation and alternative pain relief.
+Aspirin irreversibly acetylates cyclooxygenase (COX) enzymes. At low doses, it preferentially inhibits COX-1 in platelets, preventing thromboxane A₂ production and thereby reducing platelet aggregation for the lifespan of the platelet (approximately 7–10 days). At higher doses, inhibition of COX-2 contributes to anti-inflammatory, analgesic, and antipyretic effects.
 
-Follow-up: Patient recovered after stopping medication.
+This irreversible mechanism distinguishes aspirin from many other NSAIDs and explains why a single low dose can have prolonged antiplatelet activity.
+
+3. Approved Clinical Uses
+
+Current evidence supports aspirin for several important indications:
+
+Secondary prevention after myocardial infarction.
+Secondary prevention after ischemic stroke or transient ischemic attack.
+Acute coronary syndrome.
+Following coronary stent placement as part of dual antiplatelet therapy.
+Selected patients undergoing vascular surgery.
+Pain relief.
+Fever reduction.
+Anti-inflammatory treatment in selected rheumatologic disorders.
+Prevention of preeclampsia in carefully selected high-risk pregnancies using low-dose aspirin under medical supervision.
+4. Current Safety Profile
+Gastrointestinal toxicity
+
+The most common clinically important adverse effect is gastrointestinal injury. Aspirin reduces gastric mucosal protection through prostaglandin inhibition, increasing the likelihood of:
+
+Dyspepsia
+Gastritis
+Gastric ulcer
+Duodenal ulcer
+Upper gastrointestinal bleeding
+
+Risk increases with:
+
+Older age
+Previous ulcer disease
+Concurrent corticosteroids
+Anticoagulants
+Alcohol
+Other NSAIDs
+
+Patients at elevated gastrointestinal risk often benefit from concurrent proton pump inhibitor therapy when aspirin is clinically indicated.
+
+Bleeding complications
+
+Bleeding remains the major limitation of long-term aspirin therapy.
+
+Potential complications include:
+
+Gastrointestinal hemorrhage
+Intracranial hemorrhage
+Epistaxis
+Easy bruising
+Prolonged bleeding after injury
+
+Recent systematic reviews consistently conclude that while aspirin lowers ischemic cardiovascular events in selected populations, it also increases major bleeding events, requiring individualized assessment before prescribing.
+
+5. Contraindications
+
+Aspirin should generally be avoided in patients with:
+
+Active gastrointestinal bleeding
+Severe aspirin hypersensitivity
+Aspirin-induced asthma
+Active peptic ulcer disease
+Severe bleeding disorders
+Hemophilia
+Severe thrombocytopenia
+Children with viral illnesses because of the risk of Reye syndrome
+Certain stages of pregnancy unless specifically recommended by an obstetric specialist
+6. Important Drug Interactions
+
+Clinically significant interactions include:
+
+Warfarin and Direct Oral Anticoagulants
+Concurrent therapy markedly increases bleeding risk.
+
+Clopidogrel
+Combination therapy is appropriate only for selected cardiovascular indications and increases bleeding risk.
+
+Ibuprofen
+Ibuprofen may interfere with aspirin's irreversible platelet inhibition if taken at the wrong time relative to aspirin.
+
+Methotrexate
+Aspirin can reduce methotrexate clearance, increasing toxicity.
+
+Selective Serotonin Reuptake Inhibitors (SSRIs)
+Concurrent therapy modestly increases gastrointestinal bleeding risk.
+
+Alcohol
+Heavy alcohol consumption substantially increases gastrointestinal bleeding risk.
+
+7. Special Populations
+Older adults
+
+Bleeding risk increases substantially with age. Current recommendations generally discourage initiating daily aspirin solely for primary prevention in adults aged 60 years or older without established cardiovascular disease because potential harms frequently outweigh benefits.
+
+Pregnancy
+
+Low-dose aspirin (typically 81 mg/day in U.S. practice) is recommended for selected high-risk pregnancies to reduce preeclampsia risk when started during the appropriate gestational window under specialist guidance. It is not recommended routinely for all pregnancies.
+
+Children
+
+Routine aspirin use is avoided because of the association with Reye syndrome following viral infections.
+
+8. Recent Evidence
+
+Recent research continues to support aspirin as one of the most effective therapies for secondary prevention after cardiovascular events. In contrast, multiple large randomized trials and guideline reviews have shown that the net benefit for primary prevention is considerably smaller than previously believed because reductions in ischemic events are offset by increased major bleeding. Consequently, treatment decisions should be individualized based on age, cardiovascular risk, and bleeding risk rather than recommending aspirin broadly.
+
+There is also ongoing investigation into precision medicine approaches, including the use of genetic and molecular biomarkers to better identify patients most likely to benefit from aspirin while minimizing bleeding risk. These approaches remain an active area of research rather than routine clinical practice.
+
+9. Monitoring Recommendations
+
+Patients receiving chronic aspirin therapy should be monitored for:
+
+Gastrointestinal symptoms
+Evidence of occult or overt bleeding
+Hemoglobin when clinically indicated
+Medication interactions
+Changes in cardiovascular risk
+Changes in bleeding risk
+
+Patients should also be advised to report black stools, vomiting blood, persistent abdominal pain, unusual bruising, or prolonged bleeding.
+
+10. Conclusion
+
+Aspirin remains one of the most important medications in cardiovascular medicine because of its proven ability to reduce recurrent myocardial infarction, ischemic stroke, and other thrombotic events in appropriately selected patients. Nevertheless, contemporary evidence has substantially refined its use. Routine aspirin therapy for individuals without established cardiovascular disease is no longer broadly recommended because the increased risk of major bleeding may outweigh potential cardiovascular benefits. Current practice emphasizes individualized prescribing based on cardiovascular risk, bleeding risk, age, concomitant medications, and patient preferences. Ongoing research into precision medicine and biomarker-guided therapy may further improve the balance between efficacy and safety in the future.
